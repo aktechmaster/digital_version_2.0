@@ -8,7 +8,7 @@ const MENU_CATALOG = [
   { id: "jadwal_mengajar", title: "Jadwal Mengajar", desc: "Cek jadwal KBM Anda hari ini.", icon: "⌚", accent: "blue", permission: "always", modal: "modalJadwal" },
   { id: "laporan_kinerja", title: "Laporan Kinerja", desc: "Klik untuk melihat statistik: Jurnal, Piket, dan Absensi.", icon: "📊", accent: "orange", permission: "always", modal: "modalKinerja" },
   { id: "biodata_guru", title: "Biodata Guru", desc: "Klik untuk melihat data pribadi & kepegawaian.", icon: "👤", accent: "green", permission: "always", modal: "modalBiodata" },
-  { id: "input_nilai", title: "Input Nilai", desc: "Klik untuk rekap nilai siswa.", icon: "📋", accent: "cyan", permission: "always", link: "https://google.com" },
+  { id: "input_nilai", title: "Input Nilai", desc: "Klik untuk rekap nilai siswa.", icon: "📋", accent: "cyan", permission: "always", link: "https://www.e-rapor-smpit.alkautsarmukomuko.sch.id/" },
   { id: "pusat_laporan", title: "Menuju Pusat Laporan", desc: "Lihat semua rekap & laporan terpusat.", icon: "🏠", accent: "cyan", permission: "always", link: "https://google.com" },
   { id: "jurnal_perilaku", title: "Jurnal Perilaku & Sikap", desc: "Khusus Guru & Wali Kelas.", icon: "📓", accent: "purple", permission: "always", link: "https://aktechmaster.github.io/Jurnal_Prilaku_dan_Sikap_Siswa/" },
 
@@ -18,13 +18,13 @@ const MENU_CATALOG = [
   { id: "jurnal_ekstra", title: "Jurnal Ekstra", desc: "Khusus Pembina Ekstrakurikuler.", icon: "⚽", accent: "blue", permission: "is_ekstra", link: "https://aktechmaster.github.io/Jurnal-Ekstra-Kurikuler-SMP/" },
 
   // C. KHUSUS 2 (WAKUR)
-  { id: "absensi_karyawan", title: "Absensi Karyawan", desc: "Khusus Waka Kurikulum.", icon: "📋", accent: "cyan", permission: "is_wakur", link: "https://google.com" },
-  { id: "input_piket", title: "Input Piket", desc: "Khusus Waka Kurikulum & PMA.", icon: "✍️", accent: "orange", permission: "is_wakur", link: "https://google.com" },
+  { id: "absensi_karyawan", title: "Absensi Karyawan", desc: "Khusus Waka Kurikulum.", icon: "📋", accent: "cyan", permission: "is_wakur", link: "https://aktechmaster.github.io/SMP_Jurnal-Absensi-Karyawan/" },
+  { id: "input_piket", title: "Input Piket", desc: "Khusus Waka Kurikulum & PMA.", icon: "✍️", accent: "orange", permission: "is_wakur", link: "https://aktechmaster.github.io/SMP_Jurnal-Piket-SMP-IT-Al-Kautsar/" },
   { id: "laporan_piket", title: "Laporan Piket", desc: "Rekap data piket harian.", icon: "📊", accent: "green", permission: "is_wakur", link: "https://google.com" },
 
   // D. KHUSUS WALI KELAS
-  { id: "absensi_siswa", title: "Absensi Siswa", desc: "Rekap kehadiran siswa harian.", icon: "📝", accent: "cyan", permission: "is_wali_kelas", link: "https://google.com" },
-  { id: "nilai_karakter", title: "Input Nilai Karakter", desc: "Khusus Wali Kelas.", icon: "🌟", accent: "orange", permission: "is_wali_kelas", link: "https://google.com" }
+  { id: "absensi_siswa", title: "Absensi Siswa", desc: "Rekap kehadiran siswa harian.", icon: "📝", accent: "cyan", permission: "is_wali_kelas", link: "https://aktechmaster.github.io/SMP_Jurnal-Kehadiran-Siswa/" },
+  { id: "nilai_karakter", title: "Input Nilai Karakter", desc: "Khusus Wali Kelas.", icon: "🌟", accent: "orange", permission: "is_wali_kelas", link: "https://aktechmaster.github.io/Input-Nilai-Karakter/" }
 ];
 
 document.addEventListener("DOMContentLoaded", () => {
