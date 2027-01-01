@@ -13,9 +13,9 @@ const MENU_CATALOG = [
   { id: "jurnal_perilaku", title: "Jurnal Perilaku & Sikap", desc: "Khusus Guru & Wali Kelas.", icon: "📓", accent: "purple", permission: "always", link: "https://aktechmaster.github.io/Jurnal_Prilaku_dan_Sikap_Siswa/" },
 
   // B. KHUSUS 1
-  { id: "jurnal_t2q", title: "Jurnal T2Q", desc: "Tahsin & Tahfidz Al-Qur'an.", icon: "📖", accent: "purple", permission: "is_t2q", link: "https://google.com" },
-  { id: "jurnal_bpi", title: "Jurnal BPI", desc: "Klik untuk input laporan Bina Pribadi Islam.", icon: "☪️", accent: "purple", permission: "is_bpi", link: "https://google.com" },
-  { id: "jurnal_ekstra", title: "Jurnal Ekstra", desc: "Khusus Pembina Ekstrakurikuler.", icon: "⚽", accent: "blue", permission: "is_ekstra", link: "https://google.com" },
+  { id: "jurnal_t2q", title: "Jurnal T2Q", desc: "Tahsin & Tahfidz Al-Qur'an.", icon: "📖", accent: "purple", permission: "is_t2q", link: "https://aktechmaster.github.io/SMP_Jurnal-T2Q/" },
+  { id: "jurnal_bpi", title: "Jurnal BPI", desc: "Klik untuk input laporan Bina Pribadi Islam.", icon: "☪️", accent: "purple", permission: "is_bpi", link: "https://aktechmaster.github.io/SMP_Jurnal-BPI/" },
+  { id: "jurnal_ekstra", title: "Jurnal Ekstra", desc: "Khusus Pembina Ekstrakurikuler.", icon: "⚽", accent: "blue", permission: "is_ekstra", link: "https://aktechmaster.github.io/Jurnal-Ekstra-Kurikuler-SMP/" },
 
   // C. KHUSUS 2 (WAKUR)
   { id: "absensi_karyawan", title: "Absensi Karyawan", desc: "Khusus Waka Kurikulum.", icon: "📋", accent: "cyan", permission: "is_wakur", link: "https://google.com" },
