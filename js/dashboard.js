@@ -10,7 +10,7 @@ const MENU_CATALOG = [
   { id: "biodata_guru", title: "Biodata Guru", desc: "Klik untuk melihat data pribadi & kepegawaian.", icon: "👤", accent: "green", permission: "always", modal: "modalBiodata" },
   { id: "input_nilai", title: "Input Nilai", desc: "Klik untuk rekap nilai siswa.", icon: "📋", accent: "cyan", permission: "always", link: "https://google.com" },
   { id: "pusat_laporan", title: "Menuju Pusat Laporan", desc: "Lihat semua rekap & laporan terpusat.", icon: "🏠", accent: "cyan", permission: "always", link: "https://google.com" },
-  { id: "jurnal_perilaku", title: "Jurnal Perilaku & Sikap", desc: "Khusus Guru & Wali Kelas.", icon: "📓", accent: "purple", permission: "always", link: "https://google.com" },
+  { id: "jurnal_perilaku", title: "Jurnal Perilaku & Sikap", desc: "Khusus Guru & Wali Kelas.", icon: "📓", accent: "purple", permission: "always", link: "https://aktechmaster.github.io/Jurnal_Prilaku_dan_Sikap_Siswa/" },
 
   // B. KHUSUS 1
   { id: "jurnal_t2q", title: "Jurnal T2Q", desc: "Tahsin & Tahfidz Al-Qur'an.", icon: "📖", accent: "purple", permission: "is_t2q", link: "https://google.com" },
